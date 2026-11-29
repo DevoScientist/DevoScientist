@@ -67,8 +67,8 @@
    "views": 0
   },
   "Local-RAG": {
-   "clone_uniques": 3,
-   "clones": 4,
+   "clone_uniques": 4,
+   "clones": 5,
    "uniques": 0,
    "views": 0
   },
@@ -79,8 +79,8 @@
    "views": 2
   },
   "OCR-text-extraction": {
-   "clone_uniques": 3,
-   "clones": 3,
+   "clone_uniques": 2,
+   "clones": 2,
    "uniques": 0,
    "views": 0
   },
@@ -115,8 +115,8 @@
    "views": 0
   },
   "harmony.ai": {
-   "clone_uniques": 4,
-   "clones": 4,
+   "clone_uniques": 8,
+   "clones": 8,
    "uniques": 0,
    "views": 0
   },
@@ -148,6 +148,6 @@
   "system-design-primer",
   "tiny_python_projects"
  ],
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "window": "last 14 days as reported by GitHub"
 }
