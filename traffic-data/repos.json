@@ -1,68 +1,68 @@
 {
  "counted": {
   "A2A-protocol": {
-   "clone_uniques": 2,
-   "clones": 2,
+   "clone_uniques": 1,
+   "clones": 1,
    "uniques": 0,
    "views": 0
   },
   "Angular-Learning": {
-   "clone_uniques": 2,
-   "clones": 2,
+   "clone_uniques": 1,
+   "clones": 1,
    "uniques": 0,
    "views": 0
   },
   "Angular-Role-App": {
-   "clone_uniques": 3,
-   "clones": 3,
+   "clone_uniques": 2,
+   "clones": 2,
    "uniques": 0,
    "views": 0
   },
   "Angular-Routing": {
-   "clone_uniques": 2,
-   "clones": 2,
+   "clone_uniques": 1,
+   "clones": 1,
    "uniques": 0,
    "views": 0
   },
   "Angular-eCommerce-App": {
-   "clone_uniques": 2,
-   "clones": 2,
+   "clone_uniques": 1,
+   "clones": 1,
    "uniques": 0,
    "views": 0
   },
   "C-Sharp-Learning": {
-   "clone_uniques": 2,
-   "clones": 2,
+   "clone_uniques": 1,
+   "clones": 1,
    "uniques": 0,
    "views": 0
   },
   "CRM-app-using-Django": {
-   "clone_uniques": 2,
-   "clones": 2,
+   "clone_uniques": 1,
+   "clones": 1,
    "uniques": 0,
    "views": 0
   },
   "DevoScientist": {
-   "clone_uniques": 44,
-   "clones": 88,
+   "clone_uniques": 45,
+   "clones": 90,
    "uniques": 0,
    "views": 0
   },
   "Frontend-Mental-Health": {
-   "clone_uniques": 3,
-   "clones": 3,
+   "clone_uniques": 2,
+   "clones": 2,
    "uniques": 1,
    "views": 1
   },
   "HRMS-frontend-college-internship": {
-   "clone_uniques": 5,
-   "clones": 5,
+   "clone_uniques": 4,
+   "clones": 4,
    "uniques": 0,
    "views": 0
   },
   "HashLink": {
-   "clone_uniques": 3,
-   "clones": 3,
+   "clone_uniques": 2,
+   "clones": 2,
    "uniques": 0,
    "views": 0
   },
@@ -79,32 +79,32 @@
    "views": 0
   },
   "OCR-text-extraction": {
-   "clone_uniques": 2,
-   "clones": 2,
+   "clone_uniques": 1,
+   "clones": 1,
    "uniques": 0,
    "views": 0
   },
   "StreamLit-Deploy-Lunathink": {
-   "clone_uniques": 3,
-   "clones": 4,
+   "clone_uniques": 2,
+   "clones": 3,
    "uniques": 0,
    "views": 0
   },
   "TRCG-Agent": {
    "clone_uniques": 0,
    "clones": 0,
-   "uniques": 0,
-   "views": 0
+   "uniques": 1,
+   "views": 1
   },
   "We-Hire-Model": {
-   "clone_uniques": 3,
-   "clones": 3,
+   "clone_uniques": 2,
+   "clones": 2,
    "uniques": 0,
    "views": 0
   },
   "fastapi-auth-RBAC": {
-   "clone_uniques": 2,
-   "clones": 2,
+   "clone_uniques": 1,
+   "clones": 1,
    "uniques": 0,
    "views": 0
   },
@@ -115,20 +115,20 @@
    "views": 0
   },
   "harmony.ai": {
-   "clone_uniques": 8,
-   "clones": 8,
+   "clone_uniques": 7,
+   "clones": 7,
    "uniques": 0,
    "views": 0
   },
   "health-care-app": {
-   "clone_uniques": 2,
-   "clones": 2,
+   "clone_uniques": 1,
+   "clones": 1,
    "uniques": 0,
    "views": 0
   },
   "security": {
-   "clone_uniques": 2,
-   "clones": 2,
+   "clone_uniques": 1,
+   "clones": 1,
    "uniques": 0,
    "views": 0
   }
@@ -148,6 +148,6 @@
   "system-design-primer",
   "tiny_python_projects"
  ],
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "window": "last 14 days as reported by GitHub"
 }
