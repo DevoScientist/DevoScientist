@@ -13,8 +13,8 @@
    "views": 0
   },
   "Angular-Role-App": {
-   "clone_uniques": 2,
-   "clones": 2,
+   "clone_uniques": 1,
+   "clones": 1,
    "uniques": 0,
    "views": 0
   },
@@ -43,38 +43,38 @@
    "views": 0
   },
   "DevoScientist": {
-   "clone_uniques": 45,
-   "clones": 90,
+   "clone_uniques": 42,
+   "clones": 87,
    "uniques": 0,
    "views": 0
   },
   "Frontend-Mental-Health": {
-   "clone_uniques": 2,
-   "clones": 2,
+   "clone_uniques": 1,
+   "clones": 1,
    "uniques": 1,
    "views": 1
   },
   "HRMS-frontend-college-internship": {
-   "clone_uniques": 4,
-   "clones": 4,
+   "clone_uniques": 3,
+   "clones": 3,
    "uniques": 0,
    "views": 0
   },
   "HashLink": {
-   "clone_uniques": 2,
-   "clones": 2,
+   "clone_uniques": 1,
+   "clones": 1,
    "uniques": 0,
    "views": 0
   },
   "Local-RAG": {
-   "clone_uniques": 4,
-   "clones": 5,
+   "clone_uniques": 3,
+   "clones": 4,
    "uniques": 0,
    "views": 0
   },
   "LunaThink": {
-   "clone_uniques": 8,
-   "clones": 12,
+   "clone_uniques": 7,
+   "clones": 11,
    "uniques": 0,
    "views": 0
   },
@@ -97,8 +97,8 @@
    "views": 1
   },
   "We-Hire-Model": {
-   "clone_uniques": 2,
-   "clones": 2,
+   "clone_uniques": 1,
+   "clones": 1,
    "uniques": 0,
    "views": 0
   },
@@ -109,8 +109,8 @@
    "views": 0
   },
   "fastapi-practice": {
-   "clone_uniques": 5,
-   "clones": 6,
+   "clone_uniques": 3,
+   "clones": 4,
    "uniques": 0,
    "views": 0
   },
@@ -148,6 +148,6 @@
   "system-design-primer",
   "tiny_python_projects"
  ],
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "window": "last 14 days as reported by GitHub"
 }
