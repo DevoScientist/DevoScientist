@@ -43,8 +43,8 @@
    "views": 0
   },
   "DevoScientist": {
-   "clone_uniques": 60,
-   "clones": 115,
+   "clone_uniques": 61,
+   "clones": 116,
    "uniques": 1,
    "views": 1
   },
@@ -55,14 +55,14 @@
    "views": 1
   },
   "HRMS-frontend-college-internship": {
-   "clone_uniques": 3,
-   "clones": 3,
+   "clone_uniques": 2,
+   "clones": 2,
    "uniques": 0,
    "views": 0
   },
   "HashLink": {
-   "clone_uniques": 1,
-   "clones": 1,
+   "clone_uniques": 2,
+   "clones": 2,
    "uniques": 0,
    "views": 0
   },
@@ -74,7 +74,7 @@
   },
   "LunaThink": {
    "clone_uniques": 5,
-   "clones": 8,
+   "clones": 6,
    "uniques": 0,
    "views": 0
   },
@@ -148,6 +148,6 @@
   "system-design-primer",
   "tiny_python_projects"
  ],
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "window": "last 14 days as reported by GitHub"
 }
