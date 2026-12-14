@@ -1,32 +1,32 @@
 {
  "counted": {
   "A2A-protocol": {
-   "clone_uniques": 2,
-   "clones": 2,
+   "clone_uniques": 4,
+   "clones": 4,
    "uniques": 0,
    "views": 0
   },
   "Angular-Learning": {
-   "clone_uniques": 6,
-   "clones": 6,
+   "clone_uniques": 7,
+   "clones": 7,
    "uniques": 1,
    "views": 1
   },
   "Angular-Role-App": {
-   "clone_uniques": 3,
-   "clones": 3,
+   "clone_uniques": 5,
+   "clones": 5,
    "uniques": 0,
    "views": 0
   },
   "Angular-Routing": {
-   "clone_uniques": 3,
-   "clones": 3,
+   "clone_uniques": 5,
+   "clones": 5,
    "uniques": 0,
    "views": 0
   },
   "Angular-eCommerce-App": {
-   "clone_uniques": 3,
-   "clones": 3,
+   "clone_uniques": 5,
+   "clones": 5,
    "uniques": 0,
    "views": 0
   },
@@ -37,13 +37,13 @@
    "views": 0
   },
   "CRM-app-using-Django": {
-   "clone_uniques": 3,
-   "clones": 3,
+   "clone_uniques": 4,
+   "clones": 4,
    "uniques": 0,
    "views": 0
   },
   "DevoScientist": {
-   "clone_uniques": 51,
+   "clone_uniques": 53,
    "clones": 100,
    "uniques": 1,
    "views": 1
@@ -55,20 +55,20 @@
    "views": 0
   },
   "HRMS-frontend-college-internship": {
-   "clone_uniques": 5,
-   "clones": 6,
+   "clone_uniques": 9,
+   "clones": 10,
    "uniques": 0,
    "views": 0
   },
   "HashLink": {
-   "clone_uniques": 3,
-   "clones": 3,
+   "clone_uniques": 5,
+   "clones": 5,
    "uniques": 0,
    "views": 0
   },
   "Local-RAG": {
-   "clone_uniques": 5,
-   "clones": 5,
+   "clone_uniques": 6,
+   "clones": 6,
    "uniques": 0,
    "views": 0
   },
@@ -79,14 +79,14 @@
    "views": 1
   },
   "OCR-text-extraction": {
-   "clone_uniques": 11,
-   "clones": 11,
+   "clone_uniques": 12,
+   "clones": 12,
    "uniques": 0,
    "views": 0
   },
   "StreamLit-Deploy-Lunathink": {
-   "clone_uniques": 1,
-   "clones": 1,
+   "clone_uniques": 4,
+   "clones": 4,
    "uniques": 0,
    "views": 0
   },
@@ -103,14 +103,14 @@
    "views": 0
   },
   "fastapi-auth-RBAC": {
-   "clone_uniques": 4,
-   "clones": 5,
+   "clone_uniques": 5,
+   "clones": 6,
    "uniques": 0,
    "views": 0
   },
   "fastapi-practice": {
-   "clone_uniques": 5,
-   "clones": 5,
+   "clone_uniques": 6,
+   "clones": 6,
    "uniques": 0,
    "views": 0
   },
@@ -121,14 +121,14 @@
    "views": 0
   },
   "health-care-app": {
-   "clone_uniques": 4,
-   "clones": 4,
+   "clone_uniques": 5,
+   "clones": 5,
    "uniques": 0,
    "views": 0
   },
   "security": {
-   "clone_uniques": 4,
-   "clones": 5,
+   "clone_uniques": 6,
+   "clones": 7,
    "uniques": 0,
    "views": 0
   }
@@ -148,6 +148,6 @@
   "system-design-primer",
   "tiny_python_projects"
  ],
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "window": "last 14 days as reported by GitHub"
 }
