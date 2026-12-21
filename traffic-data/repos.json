@@ -1,26 +1,26 @@
 {
  "counted": {
   "A2A-protocol": {
-   "clone_uniques": 7,
-   "clones": 7,
+   "clone_uniques": 6,
+   "clones": 6,
    "uniques": 0,
    "views": 0
   },
   "Angular-Learning": {
-   "clone_uniques": 7,
-   "clones": 7,
+   "clone_uniques": 8,
+   "clones": 8,
    "uniques": 1,
    "views": 1
   },
   "Angular-Role-App": {
-   "clone_uniques": 6,
-   "clones": 6,
+   "clone_uniques": 7,
+   "clones": 7,
    "uniques": 0,
    "views": 0
   },
   "Angular-Routing": {
-   "clone_uniques": 6,
-   "clones": 6,
+   "clone_uniques": 7,
+   "clones": 7,
    "uniques": 0,
    "views": 0
   },
@@ -43,8 +43,8 @@
    "views": 0
   },
   "DevoScientist": {
-   "clone_uniques": 51,
-   "clones": 101,
+   "clone_uniques": 53,
+   "clones": 105,
    "uniques": 0,
    "views": 0
   },
@@ -61,8 +61,8 @@
    "views": 0
   },
   "HashLink": {
-   "clone_uniques": 7,
-   "clones": 7,
+   "clone_uniques": 6,
+   "clones": 6,
    "uniques": 1,
    "views": 1
   },
@@ -73,8 +73,8 @@
    "views": 0
   },
   "LunaThink": {
-   "clone_uniques": 12,
-   "clones": 12,
+   "clone_uniques": 11,
+   "clones": 11,
    "uniques": 1,
    "views": 1
   },
@@ -109,8 +109,8 @@
    "views": 0
   },
   "fastapi-practice": {
-   "clone_uniques": 6,
-   "clones": 6,
+   "clone_uniques": 7,
+   "clones": 7,
    "uniques": 0,
    "views": 0
   },
@@ -121,14 +121,14 @@
    "views": 0
   },
   "health-care-app": {
-   "clone_uniques": 6,
-   "clones": 6,
+   "clone_uniques": 8,
+   "clones": 8,
    "uniques": 0,
    "views": 0
   },
   "security": {
-   "clone_uniques": 8,
-   "clones": 9,
+   "clone_uniques": 7,
+   "clones": 8,
    "uniques": 0,
    "views": 0
   }
@@ -148,6 +148,6 @@
   "system-design-primer",
   "tiny_python_projects"
  ],
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "window": "last 14 days as reported by GitHub"
 }
