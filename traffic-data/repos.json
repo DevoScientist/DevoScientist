@@ -1,14 +1,14 @@
 {
  "counted": {
   "A2A-protocol": {
-   "clone_uniques": 6,
-   "clones": 6,
+   "clone_uniques": 9,
+   "clones": 9,
    "uniques": 0,
    "views": 0
   },
   "Angular-Learning": {
-   "clone_uniques": 7,
-   "clones": 7,
+   "clone_uniques": 6,
+   "clones": 6,
    "uniques": 0,
    "views": 0
   },
@@ -31,20 +31,20 @@
    "views": 0
   },
   "C-Sharp-Learning": {
+   "clone_uniques": 4,
+   "clones": 4,
+   "uniques": 0,
+   "views": 0
+  },
+  "CRM-app-using-Django": {
    "clone_uniques": 5,
    "clones": 5,
    "uniques": 0,
    "views": 0
   },
-  "CRM-app-using-Django": {
-   "clone_uniques": 6,
-   "clones": 6,
-   "uniques": 0,
-   "views": 0
-  },
   "DevoScientist": {
-   "clone_uniques": 61,
-   "clones": 125,
+   "clone_uniques": 56,
+   "clones": 113,
    "uniques": 0,
    "views": 0
   },
@@ -55,8 +55,8 @@
    "views": 1
   },
   "HRMS-frontend-college-internship": {
-   "clone_uniques": 11,
-   "clones": 12,
+   "clone_uniques": 9,
+   "clones": 9,
    "uniques": 0,
    "views": 0
   },
@@ -67,14 +67,14 @@
    "views": 1
   },
   "Local-RAG": {
-   "clone_uniques": 10,
-   "clones": 11,
+   "clone_uniques": 9,
+   "clones": 10,
    "uniques": 0,
    "views": 0
   },
   "LunaThink": {
-   "clone_uniques": 12,
-   "clones": 15,
+   "clone_uniques": 11,
+   "clones": 14,
    "uniques": 0,
    "views": 0
   },
@@ -97,26 +97,26 @@
    "views": 1
   },
   "We-Hire-Model": {
+   "clone_uniques": 5,
+   "clones": 5,
+   "uniques": 0,
+   "views": 0
+  },
+  "fastapi-auth-RBAC": {
+   "clone_uniques": 6,
+   "clones": 6,
+   "uniques": 0,
+   "views": 0
+  },
+  "fastapi-practice": {
    "clone_uniques": 7,
    "clones": 7,
    "uniques": 0,
    "views": 0
   },
-  "fastapi-auth-RBAC": {
-   "clone_uniques": 8,
-   "clones": 9,
-   "uniques": 0,
-   "views": 0
-  },
-  "fastapi-practice": {
-   "clone_uniques": 8,
-   "clones": 8,
-   "uniques": 0,
-   "views": 0
-  },
   "harmony.ai": {
-   "clone_uniques": 6,
-   "clones": 6,
+   "clone_uniques": 5,
+   "clones": 5,
    "uniques": 1,
    "views": 1
   },
@@ -127,8 +127,8 @@
    "views": 0
   },
   "security": {
-   "clone_uniques": 7,
-   "clones": 8,
+   "clone_uniques": 5,
+   "clones": 5,
    "uniques": 0,
    "views": 0
   }
@@ -148,6 +148,6 @@
   "system-design-primer",
   "tiny_python_projects"
  ],
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "window": "last 14 days as reported by GitHub"
 }
